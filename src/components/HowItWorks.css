@@ -1,0 +1,12 @@
+.how { padding: 120px 0 130px; }
+.how__intro { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: start; }
+.how__eyebrow { font-size: 17px; margin-bottom: 4px; }
+.how__title { font-size: 38px; line-height: 1.55; }
+.how__lead { font-size: 15px; line-height: 1.7; padding-top: 22px; max-width: 520px; }
+.how__steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 72px; margin-top: 90px; align-items: start; }
+@media (max-width: 860px) {
+  .how { padding: 72px 0; }
+  .how__intro, .how__steps { grid-template-columns: 1fr; gap: 40px; }
+  .how__title { font-size: 30px; }
+  .how__steps { margin-top: 56px; }
+}

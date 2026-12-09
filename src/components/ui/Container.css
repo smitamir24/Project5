@@ -1,0 +1,2 @@
+.container { width: min(100% - 48px, 1040px); margin-inline: auto; }
+.container--wide { width: min(100% - 48px, 1136px); }

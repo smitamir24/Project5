@@ -1,0 +1,7 @@
+.ccard { position: absolute; left: -48px; top: 266px; width: 226px; min-height: 224px; padding: 22px 22px 20px; background: #fff; box-shadow: 0 4px 18px rgba(0,0,0,0.14); text-align: center; }
+.ccard__label { font-size: 12px; display: inline-block; padding: 0 12px 4px; border-bottom: 1px solid #ccc; }
+.ccard__avatar { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; object-position: 50% 15%; margin: 14px auto 4px; background: var(--mint); }
+.ccard__name { font-size: 9px; margin-bottom: 14px; }
+.ccard__heading { font-family: var(--serif); font-weight: 700; font-size: 14px; text-align: left; margin-bottom: 10px; }
+.ccard__list { text-align: left; font-size: 9px; line-height: 2; padding-left: 16px; list-style: disc; }
+@media (max-width: 760px) { .ccard { left: 12px; top: auto; bottom: -48px; } }

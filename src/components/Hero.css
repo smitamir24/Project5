@@ -1,0 +1,18 @@
+.hero { position: relative; min-height: 675px; display: flex; align-items: center; overflow: hidden; }
+.hero__bg {
+  position: absolute; inset: 0;
+  background-repeat: no-repeat; background-position: right center; background-size: auto 100%;
+}
+.hero__bg::after {
+  content: ''; position: absolute; inset: 0;
+  background: linear-gradient(90deg, #fff 0%, #fff 38%, rgba(255,255,255,0) 58%);
+}
+.hero__content { position: relative; }
+.hero__title { font-size: 52px; line-height: 1.17; margin-bottom: 28px; }
+.hero__text { max-width: 400px; font-size: 16px; color: var(--muted); margin-bottom: 40px; }
+@media (max-width: 860px) {
+  .hero { min-height: 560px; }
+  .hero__bg { background-size: cover; background-position: 70% center; }
+  .hero__bg::after { background: linear-gradient(90deg, rgba(255,255,255,0.95) 0%, rgba(255,255,255,0.75) 60%, rgba(255,255,255,0.3) 100%); }
+  .hero__title { font-size: 40px; }
+}

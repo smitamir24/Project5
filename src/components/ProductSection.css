@@ -1,0 +1,12 @@
+.product { padding: 110px 0 130px; }
+.product__inner { display: grid; grid-template-columns: 482px 1fr; gap: 66px; align-items: center; }
+.product__visual { position: relative; }
+.product__visual > img { width: 100%; height: auto; aspect-ratio: 259 / 232; object-fit: cover; border-radius: 12px; }
+.product__eyebrow { font-size: 17px; margin-bottom: 6px; }
+.product__title { font-size: 34px; line-height: 1.6; margin-bottom: 16px; }
+.product__text { font-size: 15px; line-height: 1.6; margin-bottom: 30px; max-width: 440px; }
+@media (max-width: 980px) {
+  .product { padding: 72px 0 96px; }
+  .product__inner { grid-template-columns: 1fr; gap: 80px; }
+  .product__title { font-size: 28px; }
+}

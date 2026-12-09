@@ -1,0 +1,11 @@
+.story { background: var(--forest); color: #fff; padding: 110px 0 120px; }
+.story__inner { display: grid; grid-template-columns: 1fr 675px; gap: 48px; align-items: center; }
+.story__title { font-family: var(--serif); font-weight: 700; font-size: 36px; line-height: 1.55; margin-bottom: 20px; }
+.story__text { font-size: 17px; margin-bottom: 38px; max-width: 360px; }
+.story__video { padding: 0; border: 0; background: none; cursor: pointer; border-radius: 12px; overflow: hidden; width: 100%; }
+.story__video img { width: 100%; height: auto; aspect-ratio: 363 / 209; object-fit: cover; }
+@media (max-width: 980px) {
+  .story { padding: 72px 0; }
+  .story__inner { grid-template-columns: 1fr; }
+  .story__title { font-size: 30px; }
+}
